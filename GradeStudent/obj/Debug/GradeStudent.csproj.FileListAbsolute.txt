@@ -1,0 +1,10 @@
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\bin\Debug\GradeStudent.exe.config
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\bin\Debug\GradeStudent.exe
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\bin\Debug\GradeStudent.pdb
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\obj\Debug\GradeStudent.csproj.AssemblyReference.cache
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\obj\Debug\GradeStudent.Form1.resources
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\obj\Debug\GradeStudent.Properties.Resources.resources
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\obj\Debug\GradeStudent.csproj.GenerateResource.cache
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\obj\Debug\GradeStudent.csproj.CoreCompileInputs.cache
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\obj\Debug\GradeStudent.exe
+C:\Users\storozhenko_ya\source\repos\GradeStudent\GradeStudent\obj\Debug\GradeStudent.pdb
